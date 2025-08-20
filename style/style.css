@@ -1,0 +1,15 @@
+body {
+    max-width: 1240px;
+    margin: 0px auto;
+}
+
+#productsCitybazar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-image {
+    width: 50%;
+
+}
